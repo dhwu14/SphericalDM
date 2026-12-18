@@ -27,7 +27,7 @@ make
 ./SphericalDM --help
 ```
 
-### Example KKDDM run
+### Example CasDM run
 
 Generate an equal-mass NFW halo and evolve it with the radial-shell recoil prescription. The following is a small, illustrative run using a supplied halo starting point, not a fitted cosmology or a resolution-converged calculation:
 
