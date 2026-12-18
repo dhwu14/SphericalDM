@@ -4,7 +4,7 @@ SphericalDM is a standalone N-body code for evolving isolated, spherically symme
 
 The code retains the full six-dimensional phase space of the particles while computing gravity from the spherically averaged enclosed mass. It evolves halos using a leapfrog integrator and implements time-dependent decay rates and recoil velocities. In the equal-mass, radial-shell recoil prescription, pairs receive opposite impulses along their separation vector, conserving linear and angular momentum up to numerical precision. The code also supports the non-decaying cold dark matter (CDM) limit.
 
-The implementation includes initial-condition generation for exponentially truncated Navarro–Frenk–White (NFW) halos using an adapted version of Vinh Tran’s isolated-halo IC generator, import of equal-mass HDF5 initial conditions, rotation-curve extraction, and a multistart fitting workflow for the [LITTLE THINGS](https://arxiv.org/abs/1502.01281) dwarf galaxies. The spherical approximation is intended for radial observables of isolated halos, rather than general cosmological or hydrodynamical simulations.
+The implementation includes initial-condition generation for exponentially truncated Navarro–Frenk–White (NFW) halos using an adapted version of the isolated halo IC generator developed in [arXiv:2405.02388](https://arxiv.org/abs/2405.02388) [arXiv:2512.00145](https://arxiv.org/abs/2512.00145), import of equal-mass HDF5 initial conditions, rotation-curve extraction, and a multistart fitting workflow for the [LITTLE THINGS](https://arxiv.org/abs/1502.01281) dwarf galaxies. The spherical approximation is intended for radial observables of isolated halos, rather than general cosmological or hydrodynamical simulations.
 
 ## Getting started
 
