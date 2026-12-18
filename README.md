@@ -4,7 +4,7 @@ SphericalDM is a standalone N-body code for evolving isolated, spherically symme
 
 The code retains the full six-dimensional phase space of the particles while computing gravity from the spherically averaged enclosed mass. It evolves halos using a leapfrog integrator and implements time-dependent decay rates and recoil velocities. In the equal-mass, radial-shell recoil prescription, pairs receive opposite impulses along their separation vector, conserving linear and angular momentum up to numerical precision. The code also supports the non-decaying cold dark matter (CDM) limit.
 
-The implementation includes initial-condition generation for exponentially truncated Navarro–Frenk–White (NFW) halos using an adapted version of the isolated halo IC generator developed in [arXiv:2405.02388](https://arxiv.org/abs/2405.02388) [arXiv:2512.00145](https://arxiv.org/abs/2512.00145), import of equal-mass HDF5 initial conditions, rotation-curve extraction, and a multistart fitting workflow for the [LITTLE THINGS](https://arxiv.org/abs/1502.01281) dwarf galaxies. The spherical approximation is intended for radial observables of isolated halos, rather than general cosmological or hydrodynamical simulations.
+The implementation includes initial-condition generation for exponentially truncated Navarro–Frenk–White (NFW) halos using an adapted version of the isolated halo IC generator developed in [arXiv:2405.02388](https://arxiv.org/abs/2405.02388) and [arXiv:2512.00145](https://arxiv.org/abs/2512.00145), import of equal-mass HDF5 initial conditions, rotation-curve extraction, and a multistart fitting workflow for the [LITTLE THINGS](https://arxiv.org/abs/1502.01281) dwarf galaxies. The spherical approximation is intended for radial observables of isolated halos, rather than general cosmological or hydrodynamical simulations.
 
 ## Getting started
 
@@ -105,7 +105,10 @@ The first command checks adaptive shell selection. The second compares the optim
 
 ## Acknowledgments
 
-For analyses using the LITTLE THINGS observations, please also cite S.-H. Oh et al., *High-resolution mass models of dwarf galaxies from LITTLE THINGS*, [arXiv:1502.01281](https://arxiv.org/abs/1502.01281).
+For analyses using the LITTLE THINGS observations, please also cite the original survey and the rotation-curve and mass-model catalogue:
+
+- D. A. Hunter et al., *LITTLE THINGS*, Astron. J. **144**, 134 (2012), [arXiv:1208.5834](https://arxiv.org/abs/1208.5834).
+- S.-H. Oh et al., *High-resolution mass models of dwarf galaxies from LITTLE THINGS*, Astron. J. **149**, 180 (2015), [arXiv:1502.01281](https://arxiv.org/abs/1502.01281).
 
 We thank Vinh Tran for providing the isolated halo initial-condition generator, which has been adapted for use in SphericalDM. For the implementation and application of these initial conditions, we refer to:
 
