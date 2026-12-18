@@ -1,4 +1,4 @@
-# SphericalDM: Spherical N-body simulations of cascading dark matter
+# SphericalDM
 
 SphericalDM is a standalone N-body code for evolving isolated, spherically symmetric dark matter halos in the presence of tower dark matter decays, motivated by the [Dark Dimension scenario](https://arxiv.org/abs/2205.12293) and [cascading dark matter](https://arxiv.org/abs/2209.09249).
 
