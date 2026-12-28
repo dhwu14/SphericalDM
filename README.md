@@ -119,7 +119,7 @@ We thank Vinh Tran for providing the isolated halo initial-condition generator, 
 
 If you use this code or its results in your research, please cite our paper:
 
-- David Fulcher, Georges Obied, Cumrun Vafa, David H. Wu, and Oliver Zier, *The Core-Cusp Problem and the Cascading Dark Matter Tower* (2026)
+- David Fulcher, Georges Obied, Cumrun Vafa, David H. Wu, and Oliver Zier, *The Core-Cusp Problem and the Cascading Dark Matter Tower*, [arXiv:2612.39898](https://arxiv.org/abs/2612.39898)
 
 ### Authors
 
